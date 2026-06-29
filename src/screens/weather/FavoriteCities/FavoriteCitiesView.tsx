@@ -21,7 +21,7 @@ export default function FavoriteCitiesView({
   error,
 }: FavoriteCitiesViewType) {
   return (
-    <WeatherLayout title='FavoriteCities'>
+    <WeatherLayout title='Saved'>
       <Loader loader={isLoading} />
       <View style={styles.container}>
         {error ? (

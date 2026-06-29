@@ -14,8 +14,8 @@ export default function RootNavigator() {
       <Stack.Screen name='Init' component={InitScreen} />
       <Stack.Screen name='Home' component={HomePage} />
       <Stack.Screen name='Forecast' component={ForecastContainer} />
-      <Stack.Screen name='MapLocation' component={MapLocation} />
-      <Stack.Screen name='FavoriteCities' component={FavoriteCities} />
+      <Stack.Screen name='Map' component={MapLocation} />
+      <Stack.Screen name='Saved' component={FavoriteCities} />
     </Stack.Navigator>
   );
 }

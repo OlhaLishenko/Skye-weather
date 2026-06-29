@@ -25,7 +25,7 @@ export function useMenuButtonNavigation() {
 
   return {
     navigateToForecast,
-    navigateToMap: () => navigation.navigate("MapLocation"),
-    navigateToFavorites: () => navigation.navigate("FavoriteCities"),
+    navigateToMap: () => navigation.navigate("Map"),
+    navigateToFavorites: () => navigation.navigate("Saved"),
   };
 }

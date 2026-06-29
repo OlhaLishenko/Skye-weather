@@ -4,7 +4,7 @@ import WeatherLayout from "../WeatherLayout";
 
 export default function MapLocationPage() {
   return (
-    <WeatherLayout title='MapLocation'>
+    <WeatherLayout title='Map'>
       <MapLocationView />
     </WeatherLayout>
   );
